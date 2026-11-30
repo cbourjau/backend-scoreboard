@@ -355,5 +355,22 @@
                 "version": "1.19.1"
             }
         ]
+    },
+    {
+        "date": "11/30/2026 00:13:07",
+        "failed": 1145,
+        "passed": 803,
+        "skipped": 0,
+        "total_ops": 204,
+        "versions": [
+            {
+                "name": "jaxonnxruntime",
+                "version": "0.3.0"
+            },
+            {
+                "name": "onnx",
+                "version": "1.19.1"
+            }
+        ]
     }
 ]
